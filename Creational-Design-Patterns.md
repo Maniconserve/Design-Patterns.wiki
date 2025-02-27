@@ -1,1 +1,1 @@
-Welcome to the Design-Patterns wiki!
+Instead of diving into the theory of creational design patterns, we'll focus on practical applications. For now, just remember that these patterns help in designing object creation based on the specific situation.
